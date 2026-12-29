@@ -37,6 +37,7 @@ This repository is part of my **Codeforces DSA Journey**, where I am continuousl
 Codeforces-Sheet-03-Arrays/
 │
 ├── Problem-A.cpp
+├── Problem-B.cpp
 │
 └── README.md
 ```
