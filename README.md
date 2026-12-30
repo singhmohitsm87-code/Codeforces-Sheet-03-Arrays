@@ -38,6 +38,7 @@ Codeforces-Sheet-03-Arrays/
 │
 ├── Problem-A.cpp
 ├── Problem-B.cpp
+├── Problem-B.cpp
 │
 └── README.md
 ```
