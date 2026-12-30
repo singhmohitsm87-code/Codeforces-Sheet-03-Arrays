@@ -1,4 +1,4 @@
-# 🚀 Codeforces Sheet 03 – Arrays
+# 🚀 Codeforces Sheet 03 – Arrays 
 
 A curated collection of my C++20 solutions to beginner-level programming problems from Codeforces, focusing on Arrays, Array Traversal, Element Manipulation, and Array-Based Problem Solving.
 
